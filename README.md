@@ -13,4 +13,4 @@ Software engineer contributing to core infrastructure projects. I work mostly in
 
 Distributed systems, container orchestration internals, and tracking down the kind of bug that only shows up under concurrency or scale.
 
-📫 Reach me at karunchoudhary2000@gmail.com
+📫 Reach me at karunchoudhary2000@gmail.com · [LinkedIn](https://www.linkedin.com/in/karun-choudhary/)
